@@ -18,6 +18,7 @@
 
 ![查找PS 地址和container id](https://github.com/Tencent/angel/blob/master/docs/img/worker_ps_log_link.png)
 
-然后，组装日志链接：
+然后，组装日志链接，就可以在页面上看到具体的Worker和PS日志了：
 
 ![PS日志](https://github.com/Tencent/angel/blob/master/docs/img/ps_log.png)
+
