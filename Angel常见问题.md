@@ -25,3 +25,14 @@
 # 2. 如果发现有些jar包找不到怎么办？
 
 Angel目前在提交任务时只会上传自己编译出来的jar包和一些依赖的但是hadoop环境中没有的jar包。这样做是为了尽量减少需要上传的包大小，加快任务提交速度。但是由于hadoop版本原因可能会出现一些类找不到的问题。出现这个问题时首先找到这些类属于哪些jar包，然后在Angel的lib目录下找到它，通过`angel.job.libjars`参数上传。如果你需要上传的包是系统相关的，建议修改Angel系统配置文件的`angel.job.libjars`参数（conf目录下的angel-site.xml）; 如果是任务相关的，建议直接在命令行使用`angel.job.libjars`。
+
+# 3. 如果我的Hadoop集群使用的JDK版本是1.7，我应该怎么在上面运行Angel
+
+Angel目前使用了一些Java 8的特性，所以编译和运行使用的JDK版本只能是JDK1.8。 但是如果我的Hadoop集群上只有JDK1.7时，可以通过下述方法运行Angel：
+## 上传JDK1.8到Hadoop计算节点
+## 使用Angel环境变量参数指定JAVA_HOME环境变量
+```
+--angel.am.env "JAVA_HOME=/data/jdk1.8.0_101"
+--angel.worker.env "JAVA_HOME=/data/jdk1.8.0_101"
+--angel.ps.env "JAVA_HOME=/data/jdk1.8.0_101"
+```
