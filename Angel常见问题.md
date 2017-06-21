@@ -22,3 +22,5 @@
 
 ![PS日志](https://github.com/Tencent/angel/blob/master/docs/img/ps_log.png)
 
+2 如果发现有些jar包找不到怎么办？
+Angel目前在提交任务时只会上传自己编译出来的jar包和一些依赖的但是hadoop环境中没有的jar包。这样做是为了尽量减少需要上传的包大小，加快任务提交速度。但是由于hadoop版本原因可能会出现一些类找不到的问题。出现这个问题时首先找到这些类属于哪些jar包，然后在Angel的lib目录下找到它，通过`angel.job.libjars`参数上传。如果你需要上传的包是系统相关的，建议修改Angel系统配置文件的`angel.job.libjars`（conf目录下的angel-site.xml）; 如果是任务相关的，建议直接在命令行使用`angel.job.libjars`。
