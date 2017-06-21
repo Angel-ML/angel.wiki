@@ -29,8 +29,8 @@ Angel目前在提交任务时只会上传自己编译出来的jar包和一些依
 # 3. 如果我的Hadoop集群使用的JDK版本是1.7，我应该怎么在上面运行Angel
 
 Angel目前使用了一些Java 8的特性，所以编译和运行使用的JDK版本只能是JDK1.8。 但是如果我的Hadoop集群上只有JDK1.7时，可以通过下述方法运行Angel：
-## 上传JDK1.8到Hadoop计算节点
-## 使用Angel环境变量参数指定JAVA_HOME环境变量
+* 上传JDK1.8到Hadoop计算节点
+* 使用Angel环境变量参数指定JAVA_HOME环境变量
 ```
 --angel.am.env "JAVA_HOME=/data/jdk1.8.0_101"
 --angel.worker.env "JAVA_HOME=/data/jdk1.8.0_101"
