@@ -36,3 +36,6 @@ Angel目前使用了一些Java 8的特性，所以编译和运行使用的JDK版
 --angel.worker.env "JAVA_HOME=/data/jdk1.8.0_101"
 --angel.ps.env "JAVA_HOME=/data/jdk1.8.0_101"
 ```
+
+# 4. 为什么要使用2.5.0版本的protobuf，我想使用更新的版本该怎么办？
+这个主要是为了和Hadoop环境兼容。目前官方的Hadoop和Spark包都包含有probobuf相关jar包，且版本为2.5.0，如果Angel使用其他版本的会导致Angel Master启动时需要加载两个版本的probobuf，这会导致一些兼容性问题。如果想使用更新的版本，请先升级Hadoop环境的probobuf包，Angel和它保持一致即可。
