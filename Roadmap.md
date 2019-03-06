@@ -1,12 +1,12 @@
-Angel 3.0
-* 支持Kubernetes
-* 新的图计算框架：Torch On Angel
+Angel 3.0.0
+* Support Kubernetes
+* GraphSage
 * Serving
-* AutoML：自动调参和自动特征工程
-* 代码重构：将ML Core和算法库独立出来
+* AutoML
+* Code reconstructor
 
 Angel 2.1.0
-* Spark On Angel基于特征并行的GBDT
-* Spark On Angel K-Core算法
-* Spark On Angel FM算法
-* Spark On Angel 添加PS负载更均衡的模型切分方式
+* Feature-parallel GBDT in Spark On Angel
+* K-Core in Spark On Angel
+* FM in Spark On Angel
+* Load-balanced model partitioner
