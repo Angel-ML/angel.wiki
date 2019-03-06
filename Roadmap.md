@@ -5,6 +5,9 @@ Angel 3.0.0
 * AutoML
 * Code reconstructor
 
+Angel 2.2.0
+* Fast Unfolding in Spark On Angel
+
 Angel 2.1.0
 * Feature-parallel GBDT in Spark On Angel
 * K-Core in Spark On Angel
