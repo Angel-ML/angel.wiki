@@ -1,5 +1,5 @@
 Angel 3.0.0
-* Support Kubernetes as a resouce scheduler for Angel
+* Support Kubernetes as a resouce scheduler for Angel [ISSUE-348](https://github.com/Angel-ML/angel/issues/348)
 * GraphSage
 * Serving
 * AutoML
