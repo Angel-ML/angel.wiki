@@ -9,7 +9,7 @@ Angel 2.2.0
 * Fast Unfolding in Spark On Angel [[ISSUE-677](https://github.com/Angel-ML/angel/issues/677)]
 
 Angel 2.1.0
-* Feature-parallel GBDT in Spark On Angel
-* K-Core in Spark On Angel
-* FM in Spark On Angel
-* Load-balanced model partitioner
+* Feature-parallel GBDT in Spark On Angel [[ISSUE-680](https://github.com/Angel-ML/angel/issues/680)]
+* K-Core in Spark On Angel [[ISSUE-663](https://github.com/Angel-ML/angel/issues/663)]
+* FM in Spark On Angel [[ISSUE-679](https://github.com/Angel-ML/angel/issues/679)]
+* Load-balanced model partitioner [[ISSUE-639](https://github.com/Angel-ML/angel/issues/639)]
