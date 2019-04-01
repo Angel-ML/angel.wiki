@@ -7,6 +7,7 @@ Angel 3.0.0
 
 Angel 2.2.0
 * Fast Unfolding in Spark On Angel [[ISSUE-677](https://github.com/Angel-ML/angel/issues/677)]
+* A more balanced data splitter [[ISSUE-695](https://github.com/Angel-ML/angel/issues/695)]
 
 Angel 2.1.0
 * Feature-parallel GBDT in Spark On Angel [[ISSUE-680](https://github.com/Angel-ML/angel/issues/680)]
